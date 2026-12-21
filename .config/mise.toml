@@ -77,6 +77,9 @@ run = "cargo nextest run --no-tests=warn"
 [tools."aqua:owenlamont/ryl"]
 version = "0.25.1"
 
+[tools.arbitre]
+version = "3.1.0"
+
 [tools.aube]
 version = "2.7.2"
 
@@ -93,10 +96,7 @@ version = "0.9.148"
 version = "1.14.0"
 
 [tools.hk]
-version = "2.7.0"
-
-[tools.jactionlint]
-version = "2.3.0"
+version = "2.18.0"
 
 [tools.jq]
 version = "1.8.1"
