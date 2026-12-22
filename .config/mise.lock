@@ -6,7 +6,6 @@ lockfile_version = 3
 version = "0.30.1"
 backend = "aqua:owenlamont/ryl"
 specifiers = ["0.30.1"]
-unsupported_platforms = ["macos-x64"]
 
 [tools."aqua:owenlamont/ryl"."platforms.linux-arm64"]
 checksum = "sha256:00411a1b11f04e26a6e2e4c8bfbd241a56f1ed414d08d548f72f19d7ab35accc"
@@ -36,6 +35,12 @@ provenance = "github-attestations"
 checksum = "sha256:4967162fa22171ca1218f36f30e80524574229002678b6e61654cb9a9835542e"
 url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045837"
+provenance = "github-attestations"
+
+[tools."aqua:owenlamont/ryl"."platforms.windows-arm64"]
+checksum = "sha256:d48a47c80b4c718c74686efc2d7adfdcb8b30a3bf8b8bf79037a848ce343b7f4"
+url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045840"
 provenance = "github-attestations"
 
 [tools."aqua:owenlamont/ryl"."platforms.windows-x64"]
@@ -74,9 +79,9 @@ checksum = "sha256:930459d98e3006c5d1db3758971975f080d2e49600415a48c856d95f023f5
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
 
-[tools.arbitre."platforms.macos-x64"]
-checksum = "sha256:577a2c74be1db0b5051e024729a4c13ed2502eeb9cd6c3e703c5f6d57ba8cfcc"
-url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_amd64.tar.gz"
+[tools.arbitre."platforms.windows-arm64"]
+checksum = "sha256:eec5b0bcc878d3f82a1937a42ddccacbb0fd415855c31cd33b283b347f96c90f"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_arm64.zip"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
 
 [tools.arbitre."platforms.windows-x64"]
@@ -88,7 +93,6 @@ signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release
 version = "2.12.0"
 backend = "packslip:github.com/aubepkg/aube"
 specifiers = ["v2.12.0"]
-unsupported_platforms = ["macos-x64"]
 
 [tools.aube."platforms.linux-arm64"]
 checksum = "sha256:ed67521d84093727b0d1be5c34e6122db65dfcc2c57e134717ec71c4b9218c22"
@@ -117,6 +121,12 @@ repository_ids = { repository = "1214542327" }
 [tools.aube."platforms.macos-arm64"]
 checksum = "sha256:1ed69913708d5f8a5aa45d7d4ad201d68d38c77e11d2bd1da4ba3baf7601bcc9"
 url = "https://github.com/aubepkg/aube/releases/download/v2.12.0/aube-v2.12.0-aarch64-apple-darwin.tar.gz"
+signer = "sigstore-oidc:https://github.com/aubepkg/aube/.github/workflows/release.yml"
+repository_ids = { repository = "1214542327" }
+
+[tools.aube."platforms.windows-arm64"]
+checksum = "sha256:f39fa9edbe5eba5e360832eeb273dde37929386ee68dd2abfee4697aec6378ca"
+url = "https://github.com/aubepkg/aube/releases/download/v2.12.0/aube-v2.12.0-aarch64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/aubepkg/aube/.github/workflows/release.yml"
 repository_ids = { repository = "1214542327" }
 
@@ -161,10 +171,10 @@ url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/ca
 url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870828700"
 provenance = "github-attestations"
 
-[tools.cargo-binstall."platforms.macos-x64"]
-checksum = "sha256:c3308a126b28d782b7ce40f395615d6091a56e94b982286939764bcf2737d709"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870829266"
+[tools.cargo-binstall."platforms.windows-arm64"]
+checksum = "sha256:33a65467a5831a72b7797f6ae458741633c8bbb5c235e4640fb6a92a7192cc8f"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-aarch64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870828810"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.windows-x64"]
@@ -203,10 +213,11 @@ checksum = "sha256:fe67d82a10d8597a3549364cb733a3f9cc1bfff9031b7ae46384a9f2a7209
 url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.20.2/cargo-deny-0.20.2-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/471597689"
 
-[tools.cargo-deny."platforms.macos-x64"]
-checksum = "sha256:248da7f581724e470071990c088ffc55c811981715f4cbdb258621fb79f8b7a6"
-url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.20.2/cargo-deny-0.20.2-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/471598357"
+[tools.cargo-deny."platforms.windows-arm64"]
+checksum = "sha256:975a22143262fd27476d19ee00c7af67978426e40e1dee94eed6bbade1cf87dc"
+checksum_source = "mise-versions"
+url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.20.2/cargo-deny-0.20.2-x86_64-pc-windows-msvc.tar.gz"
+url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/471599057"
 
 [tools.cargo-deny."platforms.windows-x64"]
 checksum = "sha256:975a22143262fd27476d19ee00c7af67978426e40e1dee94eed6bbade1cf87dc"
@@ -227,7 +238,6 @@ specifiers = ["1.14.1"]
 version = "2.18.0"
 backend = "packslip:github.com/jdx/hk"
 specifiers = ["2.18.0"]
-unsupported_platforms = ["macos-x64"]
 
 [tools.hk."platforms.linux-arm64"]
 checksum = "sha256:d5e23a3802b83561bee53e7857ba770992a38b69618ee2c6e191e3255e68a521"
@@ -256,6 +266,12 @@ repository_ids = { repository = "922514152" }
 [tools.hk."platforms.macos-arm64"]
 checksum = "sha256:89beae745e524c261604c859eee0e90cff079dd5642dd89d71422eea5c5daa01"
 url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-apple-darwin.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
+repository_ids = { repository = "922514152" }
+
+[tools.hk."platforms.windows-arm64"]
+checksum = "sha256:1eae73dd988d11bff766398d5ab785c333aac31c8759ab51baff6c3a521f17d9"
+url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
 repository_ids = { repository = "922514152" }
 
@@ -300,10 +316,10 @@ url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-macos-arm64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012783"
 provenance = "github-attestations"
 
-[tools.jq."platforms.macos-x64"]
-checksum = "sha256:e94b266e3c26690550006abe63152b782280f4e14374accdf04cbde844f00bc0"
-url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-macos-amd64"
-url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012782"
+[tools.jq."platforms.windows-arm64"]
+checksum = "sha256:a6fc67fedaf9128a3309a1e2ebb8b986aeccf70122ee46d2cb4849e423f0c627"
+url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-amd64.exe"
+url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012788"
 provenance = "github-attestations"
 
 [tools.jq."platforms.windows-x64"]
@@ -353,10 +369,10 @@ url = "https://github.com/rvben/rumdl/releases/download/v0.4.2/rumdl-v0.4.2-aarc
 url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/864681794"
 provenance = "github-attestations"
 
-[tools.rumdl."platforms.macos-x64"]
-checksum = "sha256:d3791b32dfd07b471e38d2a560a520009e641e074adc84960ae999efba75093d"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.2/rumdl-v0.4.2-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/864681783"
+[tools.rumdl."platforms.windows-arm64"]
+checksum = "sha256:c11b9f638c954cdc8701276519f95d8eee8a753cfb243c824e108e14d3a4915c"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.2/rumdl-v0.4.2-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/864681795"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.windows-x64"]
@@ -405,10 +421,11 @@ checksum = "sha256:56affdd8de5527894dca6dc3d7e0a99a873b0f004d7aabc30ae407d3f48b0
 url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz"
 url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056932"
 
-[tools.shellcheck."platforms.macos-x64"]
-checksum = "sha256:3c89db4edcab7cf1c27bff178882e0f6f27f7afdf54e859fa041fca10febe4c6"
-url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.x86_64.tar.xz"
-url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056930"
+[tools.shellcheck."platforms.windows-arm64"]
+checksum = "sha256:8a4e35ab0b331c85d73567b12f2a444df187f483e5079ceffa6bda1faa2e740e"
+checksum_source = "mise-versions"
+url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.zip"
+url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056944"
 
 [tools.shellcheck."platforms.windows-x64"]
 checksum = "sha256:8a4e35ab0b331c85d73567b12f2a444df187f483e5079ceffa6bda1faa2e740e"
@@ -450,10 +467,10 @@ url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1
 url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060807"
 provenance = "github-attestations"
 
-[tools.tombi."platforms.macos-x64"]
-checksum = "sha256:52c17958abb5a445fd9d06544d4c0c617e927c753cd010b7feb55609003d6a17"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060797"
+[tools.tombi."platforms.windows-arm64"]
+checksum = "sha256:d200e19b775397fe9b76099051292e8d88edc21b5674f19f91c834d34e638233"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-aarch64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060800"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.windows-x64"]
@@ -497,11 +514,11 @@ checksum_source = "mise-versions"
 url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815617361"
 
-[tools.typos."platforms.macos-x64"]
-checksum = "sha256:5324d78ad8e0ee0579e515fdfb473c5730b5c76ebbc3da99832f5c48bd08e3b2"
+[tools.typos."platforms.windows-arm64"]
+checksum = "sha256:275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815615423"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616739"
 
 [tools.typos."platforms.windows-x64"]
 checksum = "sha256:275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b"
