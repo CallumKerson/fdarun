@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>CallumKerson/renovate-config#v1.1.0"],
+  "extends": ["github>CallumKerson/renovate-config#v1.4.0"],
   "packageRules": [
     {
       "description": "Every crate ends up with Full Disk Access, so review their updates, including lock file maintenance",
