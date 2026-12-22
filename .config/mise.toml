@@ -105,9 +105,6 @@ version = "1.8.1"
 version = "0.73.0"
 depends = ["aube"]
 
-[tools.pkl]
-version = "0.32.1"
-
 [tools.rumdl]
 version = "0.3.0"
 
