@@ -3,7 +3,9 @@ experimental = true
 lockfile = true
 lockfile_platforms = [
   "linux-arm64",
+  "linux-arm64-musl",
   "linux-x64",
+  "linux-x64-musl",
   "macos-arm64",
   "windows-arm64",
   "windows-x64",
