@@ -70,7 +70,7 @@ jobs:
       id-token: write
       attestations: write
     steps:
-      - uses: jdx/packslip@ddcddd9c8c33977d2d08d5db91caec579da59aab  # v1.11.0
+      - uses: jdx/packslip@9c99dc0dc4b5607684826dfbb1ffbb1cb27f2041  # v1.12.1
         id: packslip
         with:
           download: fdarun-*.tar.xz
