@@ -71,6 +71,7 @@ path instead, signed with a certificate of your own so FDA survives upgrades:
 1. Once, create a code-signing certificate: Keychain Access → Certificate
    Assistant → Create a Certificate…, named `fdarun local`, with identity type
    Self Signed Root and certificate type Code Signing.
+
 2. After each install or upgrade:
 
    ```sh
