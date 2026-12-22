@@ -99,7 +99,7 @@ version = "1.14.1"
 version = "2.18.0"
 
 [tools.jq]
-version = "1.8.1"
+version = "1.8.2"
 
 [tools.oxfmt]
 version = "0.73.0"
