@@ -124,7 +124,7 @@ profile = "minimal"
 targets = "aarch64-apple-darwin,x86_64-apple-darwin"
 
 [tools.shellcheck]
-version = "0.11.0"
+version = "0.12.0"
 
 [tools.tombi]
 version = "1.12.0"
