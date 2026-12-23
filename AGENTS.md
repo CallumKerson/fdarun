@@ -6,7 +6,7 @@ fdarun is a macOS-only Rust CLI that lets allowlisted launchd jobs run a
 program with Full Disk Access. See the README for the security model, which
 every change must keep.
 
-- `src/main.rs`: the clap CLI and its commands.
+- `src/main.rs`: the usage-rs CLI and its commands.
 - `src/allowlist.rs`: `/etc/fdarun.toml`, loaded only when root controls it.
 - `src/caller.rs`: the calling job's label and domain.
 - `src/run.rs`: argv and hash checks, then `exec`.
