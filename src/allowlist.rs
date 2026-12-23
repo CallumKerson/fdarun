@@ -15,7 +15,7 @@ use serde::{Deserialize, Serialize};
 pub const PATH: &str = "/etc/fdarun.toml";
 
 /// The launchd domain a job runs in.
-#[derive(Clone, Copy, Debug, PartialEq, Eq, clap::ValueEnum)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, usage_rs::ValueEnum)]
 pub enum Domain {
     /// A per-user agent, run as that user.
     Agent,

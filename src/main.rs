@@ -15,37 +15,48 @@ use std::io;
 use std::path::Path;
 use std::process::ExitCode;
 
-use clap::{Parser, Subcommand};
+use usage_rs::Subcommands;
 
 use crate::allowlist::{Allowlist, Domain, jobs, jobs_mut};
 
-#[derive(Parser)]
-#[command(version, about = "Give allowlisted launchd jobs Full Disk Access")]
+#[derive(usage_rs::Cli)]
+#[usage(
+    bin = "fdarun",
+    version,
+    about = "Give allowlisted launchd jobs Full Disk Access",
+    unknown_flags = "error"
+)]
 struct Cli {
-    #[command(subcommand)]
+    #[usage(subcommand)]
     command: Command,
 }
 
-#[derive(Subcommand)]
+#[derive(Subcommands)]
 enum Command {
     /// Run a program, if the calling launchd job may run it
     Exec {
-        #[arg(required = true, trailing_var_arg = true, allow_hyphen_values = true)]
+        #[usage(arg, required, double_dash = "automatic")]
         argv: Vec<String>,
     },
     /// List the jobs and the command each may run
     List,
     /// Allow a job to run a program, pinning the program as it is now. Needs root
     Set {
+        #[usage(arg, value_enum)]
         domain: Domain,
         label: String,
-        #[arg(required = true, trailing_var_arg = true, allow_hyphen_values = true)]
+        #[usage(arg, required, double_dash = "automatic")]
         argv: Vec<String>,
     },
     /// Remove a job. Needs root
-    Remove { domain: Domain, label: String },
+    Remove {
+        #[usage(arg, value_enum)]
+        domain: Domain,
+        label: String,
+    },
     /// Change a job's label. Needs root
     Rename {
+        #[usage(arg, value_enum)]
         domain: Domain,
         from: String,
         to: String,
@@ -53,10 +64,10 @@ enum Command {
     /// Check whether this process has Full Disk Access, or whether a job may
     /// run a program
     Test {
-        #[arg(requires_all = ["label", "argv"])]
+        #[usage(arg, value_enum, requires("label", "argv"))]
         domain: Option<Domain>,
         label: Option<String>,
-        #[arg(trailing_var_arg = true, allow_hyphen_values = true)]
+        #[usage(arg, double_dash = "automatic")]
         argv: Vec<String>,
     },
 }
