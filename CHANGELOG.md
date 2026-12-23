@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/CallumKerson/fdarun/compare/v0.1.0...v0.1.1) (2026-12-23)
+
+
+### 📚 Documentation
+
+* add the blank line rumdl asks for in the README ([#40](https://github.com/CallumKerson/fdarun/issues/40)) ([bcf02a8](https://github.com/CallumKerson/fdarun/commit/bcf02a834c1beffc9358b3eb4de175982145e5b0))
+
 ## 0.1.0 (2026-10-24)
 
 
